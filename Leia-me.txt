@@ -1,0 +1,65 @@
+SISTEMA DE GESTÃO DE OFICINA MECÂNICA
+
+UTFPR - Campus Ponta Grossa | ADS - 3º Período | Orientação a Objetos 2
+
+
+
+1. PRÉ-REQUISITOS
+
+- Java JDK 17 ou superior
+
+- Apache Maven 3.8+ (ou IDE com suporte integrado a Maven, como IntelliJ IDEA,
+
+  Eclipse ou NetBeans)
+
+- XAMPP (Apache + MySQL/MariaDB) ativo na porta padrão 3306
+
+
+
+2. CONFIGURAÇÃO DO BANCO DE DADOS (MYSQL / XAMPP)
+
+1. Inicie os serviços Apache e MySQL no XAMPP.
+
+2. Acesse o phpMyAdmin em: http://localhost/phpmyadmin
+
+3. Clique na aba "Importar" (ou "SQL") e execute o script:
+
+   database/oficina_mecanica.sql
+
+4. Confirme que o banco "oficina_mecanica" foi criado com as 11 tabelas.
+
+5. Caso o seu MySQL utilize usuário ou senha diferentes do padrão do XAMPP
+
+   (usuário "root" e senha vazia), edite o arquivo:
+
+   resources/database.properties
+
+
+
+3. DEPENDÊNCIAS (MAVEN - pom.xml)
+
+- mysql-connector-j (8.4.0)
+
+  Finalidade: Conexão JDBC com MySQL/MariaDB
+
+
+
+- org.apache.poi:poi (5.2.5)
+
+  Finalidade: Exportação de relatórios em formato .xls (HU 20)
+
+
+
+- com.formdev:flatlaf (3.5.4)
+
+  Finalidade: Tema escuro moderno para Java Swing
+
+
+
+4. COMO EXECUTAR O SISTEMA
+
+1. Abra a pasta do projeto (ou o arquivo pom.xml) na sua IDE como projeto Maven.
+
+2. Aguarde o download das dependências do Maven (Reload Maven Project).
+
+3. Execute a classe principal com interface gráfica (JFrame): src/main/java/gui/PrincipalWindow.java
